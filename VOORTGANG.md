@@ -2,8 +2,8 @@
 
 ## Mijn voortgang
 
-- [ ] Module 01
-- [ ] Module 02
+- [X ] Module 01
+- [X ] Module 02
 - [ ] Module 03
 - [ ] Module 04
 - [ ] Module 05
@@ -21,8 +21,10 @@
 - [ ] Module 17
 - [ ] Module 18
 
-Laatst gewerkt aan: Module 01
+Laatst gewerkt aan:  
+02 – GitHub-checkpoint en inventory-project.
 
-Volgende stap: Module 01 afronden
+Volgende stap: 
+Resterende opdrachten van Module 02 controleren en afronden.
 
 Vragen / bugs:
