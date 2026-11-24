@@ -1,0 +1,25 @@
+1) Een programmeertaal is?
+
+Een programmeertaal is een taal waarmee je instructies aan een computer geeft. 
+Hiermee kun je software, applicaties en programma's bouwen.
+
+2) Twee toepassingen van Python buiten webontwikkeling zijn:
+
+a. Automatisering: terugkerende taken automatisch laten uitvoeren.
+b. Data-analyse: grote hoeveelheden gegevens verwerken, onderzoeken en analyseren.
+
+3) Broncode is de code die een programmeur schrijft in een programmeertaal.
+
+Een interpreter is een programma dat de broncode leest en uitvoert, zodat de computer de opdrachten kan uitvoeren.
+
+4) Drie verschillen tussen Python en JavaScript:
+
+a. JavaScript gebruikt console.log() om tekst te tonen. Python gebruikt print().
+b. JavaScript gebruikt bijvoorbeeld let om een variabele aan te maken. Python gebruikt daarvoor alleen de variabelenaam.
+c. JavaScript wordt bij webdevelopment vaak uitgevoerd in een browser. Python wordt meestal uitgevoerd door een Python-interpreter.
+
+5)Een voorraadbeheerprogramma heeft minimaal de volgende functies:
+
+a. Producten toevoegen.
+b. Voorraadaantallen wijzigen.
+c. Een overzicht van alle producten en beschikbare aantallen tonen.
