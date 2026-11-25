@@ -21,12 +21,12 @@
 - [ ] Module 17
 - [ ] Module 18
 
-Laatst gewerkt aan:  Module 05 - Gebruikersinvoer en strings.
+Laatst gewerkt aan:  Module 06, stap 4 Gebruikersinvoer en strings.
 Gewijzigde bestanden:
-- module-05/invoer.py
-- inventory-project/main.py
+- module-06/voorwaarden.py
+- module-06/toegang.py
 
-Volgende stap: Module 06 – Beslissingen met if, elif en else.
+Volgende stap: 06, stap 5 – Voorwaarden combineren met and.
 
 
 Vragen / bugs: Geen.
