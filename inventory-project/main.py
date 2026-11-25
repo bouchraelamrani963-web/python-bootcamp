@@ -16,3 +16,10 @@ prijs3 = 35.50
 print(product1, aantal1)
 print(product2, aantal2)
 print(product3, aantal3)
+
+
+product = input("Wat is de productnaam?").strip()
+
+aantal = int(input("Hoeveel stuks"))
+
+print(f"Je hebt {aantal} stuks van {product}.")
