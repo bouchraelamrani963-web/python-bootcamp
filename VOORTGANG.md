@@ -6,7 +6,7 @@
 - [X ] Module 02
 - [X ] Module 03
 - [X ] Module 04
-- [ ] Module 05
+- [X ] Module 05
 - [ ] Module 06
 - [ ] Module 07
 - [ ] Module 08
@@ -21,13 +21,12 @@
 - [ ] Module 17
 - [ ] Module 18
 
-Laatst gewerkt aan:  Module 04 - Variabelen, typen en berekeningen.
+Laatst gewerkt aan:  Module 05 - Gebruikersinvoer en strings.
 Gewijzigde bestanden:
-- module-04/variabelen.py
-- module-04/berekeningen.py
+- module-05/invoer.py
 - inventory-project/main.py
 
-Volgende stap: Module 05 – Gebruikersinvoer en strings.
+Volgende stap: Module 06 – Beslissingen met if, elif en else.
 
 
 Vragen / bugs: Geen.
