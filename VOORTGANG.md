@@ -4,7 +4,7 @@
 
 - [X ] Module 01
 - [X ] Module 02
-- [ ] Module 03
+- [X] Module 03
 - [ ] Module 04
 - [ ] Module 05
 - [ ] Module 06
@@ -22,9 +22,11 @@
 - [ ] Module 18
 
 Laatst gewerkt aan:  
-02 – GitHub-checkpoint en inventory-project.
+- module-03/hello.py
+- module-03/oefening.py
+- inventory-project/main.py
 
-Volgende stap: 
-Resterende opdrachten van Module 02 controleren en afronden.
+Volgende stap: Module 04 - Variabelen, typen en berekeningen.
 
-Vragen / bugs:
+
+Vragen / bugs: Geen.
