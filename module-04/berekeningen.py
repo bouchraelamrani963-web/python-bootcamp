@@ -19,3 +19,5 @@ print(product, aantal, totaal )
 print(5 /2) # normaal delen
 print(5 // 2) # delen en naar beneden afronden
 print(5 % 2) # rest na deling
+
+print(0.1 + 0.2)

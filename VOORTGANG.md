@@ -4,8 +4,8 @@
 
 - [X ] Module 01
 - [X ] Module 02
-- [X] Module 03
-- [ ] Module 04
+- [X ] Module 03
+- [X ] Module 04
 - [ ] Module 05
 - [ ] Module 06
 - [ ] Module 07
@@ -21,12 +21,13 @@
 - [ ] Module 17
 - [ ] Module 18
 
-Laatst gewerkt aan:  
-- module-03/hello.py
-- module-03/oefening.py
+Laatst gewerkt aan:  Module 04 - Variabelen, typen en berekeningen.
+Gewijzigde bestanden:
+- module-04/variabelen.py
+- module-04/berekeningen.py
 - inventory-project/main.py
 
-Volgende stap: Module 04 - Variabelen, typen en berekeningen.
+Volgende stap: Module 05 – Gebruikersinvoer en strings.
 
 
 Vragen / bugs: Geen.
