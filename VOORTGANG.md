@@ -7,7 +7,7 @@
 - [X ] Module 03
 - [X ] Module 04
 - [X ] Module 05
-- [ ] Module 06
+- [X ] Module 06
 - [ ] Module 07
 - [ ] Module 08
 - [ ] Module 09
@@ -21,12 +21,12 @@
 - [ ] Module 17
 - [ ] Module 18
 
-Laatst gewerkt aan:  Module 06, stap 4 Gebruikersinvoer en strings.
-Gewijzigde bestanden:
+Laatst gewerkt aan:  Module 06 – Voorwaarden.
 - module-06/voorwaarden.py
 - module-06/toegang.py
+- inventory-project/main.py
 
-Volgende stap: 06, stap 5 – Voorwaarden combineren met and.
+Volgende stap: Module 07 – Herhalingen met while en for. 
 
 
 Vragen / bugs: Geen.
