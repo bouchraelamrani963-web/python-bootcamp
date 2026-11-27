@@ -8,7 +8,7 @@
 - [X ] Module 04
 - [X ] Module 05
 - [X ] Module 06
-- [ ] Module 07
+- [X ] Module 07
 - [ ] Module 08
 - [ ] Module 09
 - [ ] Module 10
@@ -21,12 +21,13 @@
 - [ ] Module 17
 - [ ] Module 18
 
-Laatst gewerkt aan:  Module 06 – Voorwaarden.
-- module-06/voorwaarden.py
-- module-06/toegang.py
+Laatst gewerkt aan:  Module 07 – Herhalingen met while en for.
+- module-07/lussen.py
+- module-07/loops_extra.py
 - inventory-project/main.py
 
-Volgende stap: Module 07 – Herhalingen met while en for. 
+Volgende stap:Module 08 – Lijsten, tuples, sets en dictionaries.
+ 
 
 
-Vragen / bugs: Geen.
+Vragen / bugs: Extra oefenen met for, range en modulo (%).
