@@ -10,7 +10,7 @@
 - [X ] Module 06
 - [X ] Module 07
 - [X ] Module 08
-- [ ] Module 09
+- [X ] Module 09
 - [ ] Module 10
 - [ ] Module 11
 - [ ] Module 12
@@ -21,13 +21,13 @@
 - [ ] Module 17
 - [ ] Module 18
 
-Laatst gewerkt aan:  Module 08 – Lijsten, tuples, sets en dictionaries.
-Gewijzigde bestanden:
-- module-08/collecties.py
-- inventory-project/main.py
+Geleerd: functies, parameters, returnwaarden en hergebruik van code.
+Gewijzigde bestanden: functies.py, collecties.py en main.py.
+GitHub: branch aangemaakt, gecommit, gemerged en gepusht.
+Herhalen: verschil tussen return en print().
 
-Volgende stap:Module  Module 09 – Functies en hergebruik.
- 
+
+Volgende stap: Module 10 – Foutmeldingen lezen en debuggen.
 
 
 Vragen / bugs: Geen.
