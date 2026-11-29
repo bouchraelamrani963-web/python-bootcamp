@@ -22,17 +22,17 @@ voorraad = [
 ]
 print(voorraad)
 
-for artikel in voorraad:
-    print(artikel["naam"], artikel["aantal"])
-
+def toon_producten(producten):
+    for artikel in producten:
+        print(artikel["naam"], artikel["aantal"])
+toon_producten(voorraad)
 
 
 
 
 voorraad.append({"naam": "Muis", "aantal": 8})
+toon_producten(voorraad)
 
-for artikel in voorraad:
-    print(artikel["naam"], artikel["aantal"])
 
 
 
