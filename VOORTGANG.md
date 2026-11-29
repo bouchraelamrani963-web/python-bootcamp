@@ -9,7 +9,7 @@
 - [X ] Module 05
 - [X ] Module 06
 - [X ] Module 07
-- [ ] Module 08
+- [X ] Module 08
 - [ ] Module 09
 - [ ] Module 10
 - [ ] Module 11
@@ -21,13 +21,13 @@
 - [ ] Module 17
 - [ ] Module 18
 
-Laatst gewerkt aan:  Module 07 – Herhalingen met while en for.
-- module-07/lussen.py
-- module-07/loops_extra.py
+Laatst gewerkt aan:  Module 08 – Lijsten, tuples, sets en dictionaries.
+Gewijzigde bestanden:
+- module-08/collecties.py
 - inventory-project/main.py
 
-Volgende stap:Module 08 – Lijsten, tuples, sets en dictionaries.
+Volgende stap:Module  Module 09 – Functies en hergebruik.
  
 
 
-Vragen / bugs: Extra oefenen met for, range en modulo (%).
+Vragen / bugs: Geen.
