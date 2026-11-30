@@ -11,7 +11,7 @@
 - [X ] Module 07
 - [X ] Module 08
 - [X ] Module 09
-- [ ] Module 10
+- [X ] Module 10
 - [ ] Module 11
 - [ ] Module 12
 - [ ] Module 13
@@ -21,13 +21,13 @@
 - [ ] Module 17
 - [ ] Module 18
 
-Geleerd: functies, parameters, returnwaarden en hergebruik van code.
-Gewijzigde bestanden: functies.py, collecties.py en main.py.
-GitHub: branch aangemaakt, gecommit, gemerged en gepusht.
-Herhalen: verschil tussen return en print().
+Module 10 afgerond.
+Geoefend met tracebacks en drie foutsoorten.
+Debugger gebruikt en variabelen geïnspecteerd.
+GitHub Issue #1 aangemaakt.
 
 
-Volgende stap: Module 10 – Foutmeldingen lezen en debuggen.
+Volgende stap: Module 11 - Modules en imports.
 
 
 Vragen / bugs: Geen.
