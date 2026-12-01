@@ -23,3 +23,8 @@ c. JavaScript wordt bij webdevelopment vaak uitgevoerd in een browser. Python wo
 a. Producten toevoegen.
 b. Voorraadaantallen wijzigen.
 c. Een overzicht van alle producten en beschikbare aantallen tonen.
+
+6) Wat betekent conversie? 
+Conversie betekent dat je een gegevenstype omzet naar een ander gegevenstype. bv. "25" naar 25.
+Wat betekent validatie?
+Validatie betekent dat je controleert of een ingevoerde waarde aan de regels voldoet.

@@ -10,12 +10,24 @@ def toon_producten(producten):
 
 
 def voeg_product_toe(producten):
-    naam = input("Wat is de productnaam?").strip()
-    aantal = int(input("Hoeveel stuks?"))
+    while True:
+        naam = input("Wat is de productnaam? ").strip()
 
-    if aantal < 0:
-        print("Ongeldig aantal")
-        return
+        if naam == "":
+         print("Productnaam mag niet leeg zijn.")
+         continue
+
+        break
+    while True:
+        try:
+            aantal = int(input("Hoeveel stuks?"))
+            if aantal < 0:
+                print("Ongeldig aantal")
+                continue
+            break
+        except ValueError:
+            print("Voer een geheel getal in.")
+            
 
     prijs = float(input("Wat is de prijs?"))
     nieuw_id = len(producten) + 1

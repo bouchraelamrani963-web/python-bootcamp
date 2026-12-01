@@ -13,7 +13,7 @@
 - [X ] Module 09
 - [X ] Module 10
 - [X ] Module 11
-- [ ] Module 12
+- [X ] Module 12
 - [ ] Module 13
 - [ ] Module 14
 - [ ] Module 15
@@ -21,10 +21,8 @@
 - [ ] Module 17
 - [ ] Module 18
 
-Laatst gewerkt aan: Module 11
-
-Volgende stap: Module 12 – Validatie en uitzonderingen
-
+Laatste gewerkt aan: Module 12
+Volgende stap: Module 13
 
 
 
