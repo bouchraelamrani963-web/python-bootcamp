@@ -12,7 +12,7 @@
 - [X ] Module 08
 - [X ] Module 09
 - [X ] Module 10
-- [ ] Module 11
+- [X ] Module 11
 - [ ] Module 12
 - [ ] Module 13
 - [ ] Module 14
@@ -21,13 +21,12 @@
 - [ ] Module 17
 - [ ] Module 18
 
-Module 10 afgerond.
-Geoefend met tracebacks en drie foutsoorten.
-Debugger gebruikt en variabelen geïnspecteerd.
-GitHub Issue #1 aangemaakt.
+Laatst gewerkt aan: Module 11
+
+Volgende stap: Module 12 – Validatie en uitzonderingen
 
 
-Volgende stap: Module 11 - Modules en imports.
+
 
 
 Vragen / bugs: Geen.
