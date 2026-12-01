@@ -21,8 +21,12 @@
 - [ ] Module 17
 - [ ] Module 18
 
-Laatste gewerkt aan: Module 12
-Volgende stap: Module 13
+Laatste gewerkt aan: Laatste gewerkt aan: Module 13
+Volgende stap: Foutafhandeling in storage.py afronden en testen.
+
+
+
+
 
 
 
