@@ -14,20 +14,16 @@
 - [X ] Module 10
 - [X ] Module 11
 - [X ] Module 12
-- [ ] Module 13
+- [X ] Module 13
 - [ ] Module 14
 - [ ] Module 15
 - [ ] Module 16
 - [ ] Module 17
 - [ ] Module 18
 
-Laatste gewerkt aan: Laatste gewerkt aan: Module 13
-Volgende stap: Foutafhandeling in storage.py afronden en testen.
+Laatst gewerkt aan: Module 13 – JSON en bestanden (afgerond).
 
-
-
-
-
+Volgende stap: Module 14 – Klassen en objecten.
 
 
 
