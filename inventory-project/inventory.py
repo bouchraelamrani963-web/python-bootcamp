@@ -1,3 +1,5 @@
+from product import Product
+
 def toon_menu():
     print("1. Producten tonen")
     print("2. Producten toevoegen")
@@ -6,7 +8,7 @@ def toon_menu():
 
 def toon_producten(producten):
     for artikel in producten:
-        print(artikel["naam"], artikel["aantal"])
+        print(artikel.naam, artikel.aantal)
 
 
 def voeg_product_toe(producten):
@@ -32,12 +34,7 @@ def voeg_product_toe(producten):
     prijs = float(input("Wat is de prijs?"))
     nieuw_id = len(producten) + 1
 
-    producten.append({
-        "id": nieuw_id,
-        "naam": naam,
-        "aantal": aantal,
-        "prijs": prijs
-    })
+    producten.append(Product(nieuw_id, naam, aantal, prijs))
 
     print("Product toegevoegd")
 

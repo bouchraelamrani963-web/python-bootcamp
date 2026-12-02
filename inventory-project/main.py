@@ -1,14 +1,15 @@
 import inventory 
 import storage
+from product import Product
 print("Inventory Management System")
 print("Welkom bij mijn vooraadbeheersysteem!")
 
 
 
 standaard_voorraad = [
-    {"id": 1, "naam": "Laptop", "aantal": 3, "prijs": 500},
-    {"id": 2, "naam": "Muis", "aantal": 5, "prijs": 15.50},
-    {"id": 3, "naam": "Toetsenbord", "aantal": 2, "prijs": 35.50}
+    Product(1, "Laptop", 3, 500),
+    Product(2, "Muis", 5, 15.50),
+    Product(3, "Toetsenbord", 2, 35.50)
 ]
 voorraad = storage.laad_producten()
 
