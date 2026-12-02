@@ -13,8 +13,7 @@ def laad_producten():
         return None
 
     except json.JSONDecodeError:
-        print("Het JSON-bestand is beschadigd.")
-        return None
+        raise SystemExit("Het JSON-bestand is beschadigd.")  
 
 
 def bewaar_producten(producten):
