@@ -22,5 +22,11 @@
     "naam": "Monitor",
     "aantal": 4,
     "prijs": 129.95
+  },
+  {
+    "id": 5,
+    "naam": "USB-kabel",
+    "aantal": 6,
+    "prijs": 4.99
   }
 ]
