@@ -14,6 +14,14 @@ def maak_product(producten, naam, aantal, prijs):
 
     return nieuw_product
 
+def verhoog_voorraad(product, aantal):
+    if not isinstance(aantal, int) or aantal <= 0:
+        raise ValueError("Aantal moet positief zijn.")
+
+    product.aantal += aantal
+
+    return product.aantal
+
 def toon_menu():
     print("1. Producten tonen")
     print("2. Producten toevoegen")

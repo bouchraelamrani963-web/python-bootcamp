@@ -1,9 +1,28 @@
 import unittest
 
-from inventory import maak_product
+from inventory import maak_product, verhoog_voorraad
 
 
-class TstInventory(unittest.TestCase):
+class TestInventory(unittest.TestCase):
+
+    def test_ongeldig_aantal_afwijzen(self):
+        product = maak_product([], "USB-kabel", 5, 4.99)
+
+        with self.assertRaises(ValueError):
+            verhoog_voorraad(product, -1)
+
+        with self.assertRaises(ValueError):
+            verhoog_voorraad(product, 0)
+
+        self.assertEqual(product.aantal, 5)
+    
+    def test_voorraad_verhogen(self):
+         product = maak_product([], "USB-kabel", 5, 4.99)
+
+         nieuwe_voorraad = verhoog_voorraad(product, 3)
+
+         self.assertEqual(nieuwe_voorraad, 8)
+         self.assertEqual(product.aantal, 8)
 
     def test_product_toevoegen(self):
         producten =[]
