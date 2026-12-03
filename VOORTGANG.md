@@ -16,27 +16,28 @@
 - [X ] Module 12
 - [X ] Module 13
 - [X ] Module 14
-- [ ] Module 15
+- [X ] Module 15
 - [ ] Module 16
 - [ ] Module 17
 - [ ] Module 18
 
-Laatst gewerkt aan: Module 14 – Klassen en objecten
+Laatst gewerkt aan: Module 15 – Packages, pip en virtuele omgevingen
 
 Status: Afgerond.
 
-Product-class gemaakt met vier eigenschappen.
+Virtuele omgeving (.venv) aangemaakt en geactiveerd.
 
-Objecten geïntegreerd in het voorraadbeheer.
+VS Code gebruikt de juiste Python-interpreter.
 
-JSON-opslag behouden en getest.
+pip gecontroleerd binnen de virtuele omgeving.
 
-GitHub: feature/inventory-classes gepusht.
+.gitignore gecontroleerd: .venv en cachebestanden worden genegeerd.
 
-Commit: a857dc2.
+README.md bijgewerkt met instructies voor de virtuele omgeving.
 
-Volgende stap: Module 15.
+GitHub: commit bb0534d gepusht naar main.
 
-
+Volgende stap: Module 16 – Automatisch testen en codekwaliteit.
 
 Vragen / bugs: Geen.
+
