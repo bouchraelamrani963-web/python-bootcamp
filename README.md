@@ -25,4 +25,14 @@ python -m pip --version
 De map .venv bevat de projectgebonden Python-pakketten en wordt niet naar GitHub gepusht.
 
 
+## Tests uitvoeren
+
+Voer vanuit de hoofdmap van python-bootcamp uit:
+
+```powershell
+py -m unittest discover -s inventory-project -p "test_*.py" -v 
+```
+
+
+
 

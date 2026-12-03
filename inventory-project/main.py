@@ -1,6 +1,7 @@
-import inventory 
+import inventory
 import storage
 from product import Product
+
 print("Inventory Management System")
 print("Welkom bij mijn vooraadbeheersysteem!")
 

@@ -1,5 +1,19 @@
 from product import Product
 
+
+def maak_product(producten, naam, aantal, prijs):
+    if not naam.strip():
+        raise ValueError("Productnaam mag niet leeg zijn.")
+
+    if not isinstance(aantal, int) or aantal < 0:
+        raise ValueError("Ongeldig aantal.")
+
+    nieuw_id = len(producten) + 1
+    nieuw_product = Product(nieuw_id, naam, aantal, prijs)
+    producten.append(nieuw_product)
+
+    return nieuw_product
+
 def toon_menu():
     print("1. Producten tonen")
     print("2. Producten toevoegen")
@@ -32,9 +46,7 @@ def voeg_product_toe(producten):
             
 
     prijs = float(input("Wat is de prijs?"))
-    nieuw_id = len(producten) + 1
-
-    producten.append(Product(nieuw_id, naam, aantal, prijs))
+    maak_product(producten, naam, aantal, prijs)
 
     print("Product toegevoegd")
 
