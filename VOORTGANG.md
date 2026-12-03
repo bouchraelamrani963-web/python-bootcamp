@@ -21,23 +21,15 @@
 - [ ] Module 17
 - [ ] Module 18
 
-Laatst gewerkt aan: Module 15 – Packages, pip en virtuele omgevingen
+Laatst gewerkt aan: Module 16 – Automatisch testen en codekwaliteit
 
 Status: Afgerond.
 
-Virtuele omgeving (.venv) aangemaakt en geactiveerd.
+Unittest-tests gemaakt voor rekenen en voorraadbeheer.
+Bewust foutieve test gecontroleerd.
+Ruff geïnstalleerd en importwaarschuwing opgelost.
+README bijgewerkt met testinstructies.
+GitHub-checkpoint gecommit en gepusht.
 
-VS Code gebruikt de juiste Python-interpreter.
-
-pip gecontroleerd binnen de virtuele omgeving.
-
-.gitignore gecontroleerd: .venv en cachebestanden worden genegeerd.
-
-README.md bijgewerkt met instructies voor de virtuele omgeving.
-
-GitHub: commit bb0534d gepusht naar main.
-
-Volgende stap: Module 16 – Automatisch testen en codekwaliteit.
-
+Volgende stap: Module 17.
 Vragen / bugs: Geen.
-
