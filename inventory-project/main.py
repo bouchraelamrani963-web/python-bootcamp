@@ -32,7 +32,11 @@ while True:
         storage.bewaar_producten(voorraad)
     elif keuze == "3":
         storage.exporteer_producten_csv(voorraad)
-        print("Voorraad geëxporteerd naar producten.csv")   
+        print("Voorraad geëxporteerd naar producten.csv")
+
+    elif keuze == "4":
+        inventory.verhoog_product_voorraad(voorraad)
+        storage.bewaar_producten(voorraad)       
     elif keuze == "0":
         break
 

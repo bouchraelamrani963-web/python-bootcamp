@@ -1,20 +1,29 @@
 # Inventory Management System
 
-Dit is mijn doorlopende Python-leerproject.
+Een Python-terminalapplicatie voor voorraadbeheer.
 
-Doel: een voorraadbeheersysteem ontwikkelen.
-
-Functies:
+## Functies
+- Producten bekijken.
 - Producten toevoegen.
-- Voorraad aanpassen.
-- Productoverzicht bekijken.
+- Voorraad verhogen.
+- Producten exporteren naar CSV.
 
-## CSV-export
+## Benodigdheden
+- Python 3
+- Visual Studio Code (aanbevolen)
 
-De voorraadapp kan producten exporteren naar een CSV-bestand.
+Geen externe packages nodig.
 
-Gebruik hiervoor optie 3 in het menu:
-- Kies 3. Voorraad exporteren naar CSV.
-- De producten worden opgeslagen in producten.csv.
-- Het CSV-bestand bevat de kolommen id, naam, aantal en prijs.
-- Het bestand kan worden geopend in Excel.
+## Starten
+Voer vanuit de hoofdmap uit:
+
+py inventory-project/main.py
+
+## Gegevens opslaan
+- producten.json: bewaart de voorraad.
+- producten.csv: export van de producten.
+
+## Tests uitvoeren
+Open de terminal in inventory-project:
+
+py -m unittest -v
