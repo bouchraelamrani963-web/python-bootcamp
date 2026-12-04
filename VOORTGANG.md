@@ -21,19 +21,16 @@
 - [X ] Module 17
 - [ ] Module 18
 
-Laatst gewerkt aan: Module 17 – CSV, HTTP en API-basis
+Laatst gewerkt aan: Module 18 – Afronden en eindopdracht.
 
-Status: Afgerond.
+Status: In uitvoering.
 
-- CSV-bestand gemaakt en geëxporteerd.
-- CSV-export toegevoegd aan voorraadbeheer.
-- HTTP GET-verzoek uitgevoerd met urllib.
-- JSON omgezet naar Python-dictionary.
-- HTTP-fout 404 getest.
-- Foutafhandeling toegevoegd.
+- Voorraadapp gecontroleerd en uitgebreid met voorraad verhogen.
+- JSON-opslag getest.
+- 3 automatische tests geslaagd.
 - README bijgewerkt.
 - GitHub-checkpoint gecommit en gepusht.
 
-Volgende stap: Module 18.
+Volgende stap: Decimal, datums en unittest-oefeningen.
 
 Vragen / bugs: Geen.
