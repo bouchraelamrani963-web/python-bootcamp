@@ -18,18 +18,22 @@
 - [X ] Module 14
 - [X ] Module 15
 - [X ] Module 16
-- [ ] Module 17
+- [X ] Module 17
 - [ ] Module 18
 
-Laatst gewerkt aan: Module 16 – Automatisch testen en codekwaliteit
+Laatst gewerkt aan: Module 17 – CSV, HTTP en API-basis
 
 Status: Afgerond.
 
-Unittest-tests gemaakt voor rekenen en voorraadbeheer.
-Bewust foutieve test gecontroleerd.
-Ruff geïnstalleerd en importwaarschuwing opgelost.
-README bijgewerkt met testinstructies.
-GitHub-checkpoint gecommit en gepusht.
+- CSV-bestand gemaakt en geëxporteerd.
+- CSV-export toegevoegd aan voorraadbeheer.
+- HTTP GET-verzoek uitgevoerd met urllib.
+- JSON omgezet naar Python-dictionary.
+- HTTP-fout 404 getest.
+- Foutafhandeling toegevoegd.
+- README bijgewerkt.
+- GitHub-checkpoint gecommit en gepusht.
 
-Volgende stap: Module 17.
+Volgende stap: Module 18.
+
 Vragen / bugs: Geen.
