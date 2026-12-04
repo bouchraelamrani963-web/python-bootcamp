@@ -25,6 +25,7 @@ def verhoog_voorraad(product, aantal):
 def toon_menu():
     print("1. Producten tonen")
     print("2. Producten toevoegen")
+    print("3. Voorraad exporteren naar CSV")
     print("0. Afsluiten")
 
 
