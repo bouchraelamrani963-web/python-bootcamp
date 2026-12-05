@@ -36,3 +36,12 @@ py -m unittest discover -s inventory-project -p "test_*.py" -v
 
 
 
+## Module 18 – Automatische tests
+Om de automatische tests van module 18 uit te voeren:
+
+1. Open de terminal in de hoofdmap python-bootcamp.
+2. Voer het volgende commando uit:
+
+   py -m unittest discover -s module-18 -p "test_*.py" -v
+
+De tests controleren of geldige bedragen worden geaccepteerd en ongeldige bedragen worden afgewezen.
