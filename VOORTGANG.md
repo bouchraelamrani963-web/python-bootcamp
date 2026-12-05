@@ -19,18 +19,16 @@
 - [X ] Module 15
 - [X ] Module 16
 - [X ] Module 17
-- [ ] Module 18
+- [X ] Module 18
 
-Laatst gewerkt aan: Module 18 – Afronden en eindopdracht.
-
-Status: In uitvoering.
-
-- Voorraadapp gecontroleerd en uitgebreid met voorraad verhogen.
-- JSON-opslag getest.
-- 3 automatische tests geslaagd.
+Laatst gewerkt aan: Module 18 – Afgerond (05-12-2026)
+- Decimal gebruikt voor geldbedragen.
+- Validatie: positief, eindig en maximaal twee decimalen.
+- Datums gecontroleerd met datetime.
+- Functie lees_bedrag() gemaakt.
+- Twee unittest-tests geschreven en geslaagd.
 - README bijgewerkt.
-- GitHub-checkpoint gecommit en gepusht.
 
-Volgende stap: Decimal, datums en unittest-oefeningen.
+Volgende stap:  Eindopdracht - Personal Finance Manager
 
 Vragen / bugs: Geen.
